@@ -5,7 +5,7 @@ window.APP = {
   tagline: "Rekrutmen lebih cepat dengan AI",
   logo: "",
   modul: ["pipeline", "jadwalint", "evaluasi", "onboarding", "jobdesc", "screening", "email"],
-  ai: { provider: "gemini", model: "gemini-2.0-flash" },
+  ai: { provider: "gemini", model: "gemini-3.6-flash" },
   tema: {
     theme: "dark", glass: false, accent: "#818cf8",
     vars: {
